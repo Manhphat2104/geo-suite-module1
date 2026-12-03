@@ -105,7 +105,7 @@ dạng, không trùng lặp) quan trọng hơn số lượng.
 Lấy từ repo đồ án nhóm, dùng lại để module chạy được:
 
 | File |
-|---|---|
+|---|
 | `app/core/database.py`, `app/core/exceptions.py`, `app/core/logging.py`, `app/main.py` |
 | `app/shared/llm/client.py` (Gemini client + retry) | 
 | `frontend/src/App.tsx`, `main.tsx`, `shared/`, `components/layout/` |
